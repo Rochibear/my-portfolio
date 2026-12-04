@@ -68,7 +68,7 @@
     .hero { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(2rem, 6vw, 5.5rem); align-items: center; padding-block: clamp(3rem, 7vw, 6.25rem); }
     .hero h1 { line-height: .86; }
     .greeting { display: block; margin-bottom: 1rem; font-size: clamp(1.45rem, 3vw, 2.35rem); font-weight: 800; line-height: 1.2; letter-spacing: .035em; }
-    .name { display: block; width: max-content; max-width: 100%; color: var(--display); font: 800 clamp(3.65rem, 8.9vw, 8.6rem)/.9 var(--display-font); letter-spacing: -.084em; }
+    .name { display: block; width: max-content; max-width: 100%; color: var(--display); font: 800 clamp(3.65rem, 8.9vw, 8.6rem)/.9 var(--display-font); letter-spacing: .015em; word-spacing: .08em; }
     .intro { max-width: 23rem; margin-top: 1.8rem; color: var(--muted); font-size: clamp(.98rem, 1.35vw, 1.12rem); line-height: 1.9; }
     .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.35rem; margin-top: 1.8rem; }
     .primary, .secondary { display: inline-flex; min-height: 3rem; align-items: center; justify-content: center; gap: .7rem; padding: .65rem 1.1rem; border-radius: .25rem; font-weight: 800; }
@@ -176,10 +176,13 @@
     <section class="section about" id="about" aria-labelledby="about-title">
       <h2 class="section-title" id="about-title">關於我</h2>
       <div>
-        <p>我是 Chris Su。除了設計和開發，我也做自己的創作。</p>
+        <h3>技能與創作方向</h3>
+        <p>我是 Chris Su。我做設計，也寫程式。這個網站把兩件事放在一起：從首頁排版、字距，到手機上的閱讀體驗。</p>
         <ul class="about-mark" aria-label="創作方向">
           <li>設計</li><li>開發</li><li>創作</li>
         </ul>
+        <h3>專案經歷｜個人網站改版</h3>
+        <p>2026 年 12 月，我和 AI 一起重新設計了這個作品集，挑選主視覺、調整首頁文案，並透過 GitHub Pages 發布。網站使用 HTML、CSS 和 JavaScript，支援手機版面與深淺色切換。</p>
       </div>
     </section>
   </main>
